@@ -1,7 +1,8 @@
 # Scientific PPT
 
-[![English](https://img.shields.io/badge/English-blue?style=for-the-badge)](README.md)
-[![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-lightgrey?style=for-the-badge)](README.zh-CN.md)
+<p align="center">
+  <strong>English</strong> | <a href="https://github.com/flyingsand/scientific-ppt/blob/main/README.zh-CN.md">简体中文</a>
+</p>
 
 `scientific-ppt` is a Codex skill for creating, revising, and reviewing scientific slides for oral presentations, including lab meetings, journal clubs, thesis defenses, and academic talks.
 
