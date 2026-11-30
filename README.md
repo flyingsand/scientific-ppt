@@ -1,39 +1,42 @@
 # Scientific PPT
 
-[中文](README.md) | [English](README.en.md)
+[![English](https://img.shields.io/badge/English-blue?style=for-the-badge)](README.md)
+[![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-lightgrey?style=for-the-badge)](README.zh-CN.md)
 
-`scientific-ppt` 是一个用于科研口头汇报的 Codex 技能。它可以制作、改写或审阅组会、文献汇报、答辩和学术报告的幻灯片。
+`scientific-ppt` is a Codex skill for creating, revising, and reviewing scientific slides for oral presentations, including lab meetings, journal clubs, thesis defenses, and academic talks.
 
-## 汇报设计
+## Presentation design
 
-- 按研究问题、关键证据和阶段结论推进故事，把转场和详细解释写进讲者备注。
-- 默认采用白底、蓝色结论标题和横线、黑色正文。把主要结论放在标题位置，用一张主图或一组直接比较支撑，省去固定的页底总结。
-- 裁选论文图中与本页结论相关的部分，保留必要的对照、单位和实验条件。
-- 中文默认使用圆体-简（`Yuanti SC`），缺失时回退到资源圆体（`Resource Han Rounded CN`）。英文使用 `Comic Sans MS`，统计图内英文和数字使用 `Times New Roman`。
-- 默认静态呈现。动画能说明时间变化、空间对应或机制时，先写动画脚本，再用 PowerPoint 原生动画制作，逐步放映检查并随演示交付脚本。制作原生动画需要可操作的 PowerPoint 环境。
+- Build a story around the research question, key evidence, and intermediate conclusions. Put detailed explanations and transitions in speaker notes.
+- Use a white background, blue takeaway titles and rules, and black body text by default. Let the title state the main point, supported by one main figure or a direct comparison, without a repeated summary at the bottom.
+- Select the panels needed to support each slide's conclusion while preserving necessary controls, units, and experimental conditions.
+- Use `Yuanti SC` for Chinese text, falling back to `Resource Han Rounded CN` when unavailable. Use `Comic Sans MS` for English slide text and `Times New Roman` for English text and numbers inside statistical charts.
+- Keep slides static by default. When animation helps explain changes over time, spatial correspondence, or a mechanism, write an animation script first, implement native animations in PowerPoint, inspect each step in slide show mode, and deliver the script with the presentation. Creating native animations requires an accessible PowerPoint environment.
 
-## 安装与使用
+These defaults support oral delivery. Reports intended to be read independently do not automatically inherit the same short-text limits. Explicit user requirements and supplied templates take precedence.
 
-在 macOS 或 Linux 的终端中，将仓库克隆到 Codex 的个人技能目录。
+## Installation and use
+
+On macOS or Linux, clone the repository into your personal Codex skills directory:
 
 ```bash
 mkdir -p "$HOME/.agents/skills"
 git clone https://github.com/flyingsand/scientific-ppt.git "$HOME/.agents/skills/scientific-ppt"
 ```
 
-在 Codex 中用 `$scientific-ppt` 调用技能。提供听众、时长以及论文或现有 PPT，有助于安排讲解节奏。例如可以发送下面这条请求。
+Invoke the skill in Codex with `$scientific-ppt`. Provide the audience, presentation length, and a paper or existing slide deck to help set the scope and pace. For example:
 
-> $scientific-ppt 请根据这篇论文制作一份 12 分钟的组会 PPT。听众熟悉这个领域。用论文中的关键图解释研究问题、方法和证据，并在讲者备注中写好转场。
+> $scientific-ppt Create a 12-minute lab meeting presentation based on this paper. The audience knows the field. Use the paper's key figures to explain the research question, method, and evidence, and write transitions in the speaker notes.
 
-安装位置见 [Codex 官方技能文档](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)。
+See the [official Codex skills documentation](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills) for skill installation locations.
 
-## 字体准备
+## Fonts
 
-保留 `Yuanti SC` 作为首选中文字体。环境缺少它时，使用[资源圆体的作者官方发行版](https://github.com/CyanoHao/Resource-Han-Rounded/releases/tag/v0.990)中的简体中文静态 TTF；常规字重用于正文，需要更清晰的标题时可选 Medium。字体按 SIL Open Font License 发布，许可见[作者说明](https://github.com/CyanoHao/Resource-Han-Rounded/blob/master/LICENSE.md)。本仓库不附带字体，安装技能也不会自动安装字体。
+`Yuanti SC` remains the preferred Chinese font. If it is unavailable, use the Simplified Chinese static TTF fonts from the author's [Resource Han Rounded release](https://github.com/CyanoHao/Resource-Han-Rounded/releases/tag/v0.990). Use Regular for body text and, when useful for title readability, Medium for headings. The fonts use the SIL Open Font License; see the author's [license notice](https://github.com/CyanoHao/Resource-Han-Rounded/blob/master/LICENSE.md). This repository does not bundle fonts, and installing the skill does not install them automatically.
 
-## 技能文件与来源
+## Skill files and sources
 
-- [SKILL.md](SKILL.md) 收录版式、内容取舍、叙事和交付规范。
-- [论文图改稿示例](references/examples.md)、[统计图样式](references/chart-style.md)和[动画流程](references/animation-workflow.md)提供具体参考。
-- 本技能独立整理自 Susan McConnell 的公开课程。讲义例图及其图内素材的权利归原作者或权利人。讲义和课程链接见[来源说明](references/sources.md)。
-- 三张统计图样式例图裁自 Qiushi Han、Keya Hu、Linlu Qiu、Cathy Wu 和 Kaiming He 的 VISTA 论文图 5、6(b) 和 9(b)。[论文](https://arxiv.org/abs/2610.02200v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- [SKILL.md](SKILL.md) contains the layout, content selection, narrative, and delivery instructions. The skill instructions and supporting references are currently in Chinese.
+- [Figure editing examples](references/examples.md), [statistical chart styling](references/chart-style.md), and the [animation workflow](references/animation-workflow.md) provide practical references.
+- This skill is independently compiled from Susan McConnell's public course. It is not an official release by the speaker or Stanford. Rights to lecture examples and their underlying materials remain with their respective authors or rights holders. Course and handout links are listed in [Sources](references/sources.md).
+- The three statistical chart references are cropped from Figures 5, 6(b), and 9(b) of the VISTA paper by Qiushi Han, Keya Hu, Linlu Qiu, Cathy Wu, and Kaiming He. [Paper](https://arxiv.org/abs/2610.02200v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
