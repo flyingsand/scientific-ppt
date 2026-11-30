@@ -41,6 +41,8 @@ references/images/slide-NNN.png 文件为上述公开讲义对应整页的 PNG �
 
 中文使用圆体-简（Yuanti SC）、英文使用 Comic Sans MS，以及同层级英文字号约为中文的 95% 并按渲染效果微调，也是用户审阅单页字体预览后确认的个人默认搭配，不是原课程的逐字要求。
 
+用户于 2026-11-30 确认保留 `Yuanti SC` 为首选，环境缺失时回退到资源圆体（`Resource Han Rounded CN`）。这是跨环境字体适配，不改变上述首选搭配。字体来自[作者官方发行页](https://github.com/CyanoHao/Resource-Han-Rounded/releases/tag/v0.990)，许可见[作者说明](https://github.com/CyanoHao/Resource-Han-Rounded/blob/master/LICENSE.md)；本仓库不附带字体文件。
+
 用户于 2026-10-26 进一步要求每页标题尽量用陈述句，并把汇报节奏组织成真正的故事。因此本技能将“陈述句优先、问句为少量例外”作为个人标题偏好，并把问题推进、分段深入证据、阶段收束、回访总览与结尾回应开场写成具体执行要求。这些操作细则结合上述课程结构建议与本次实际改稿形成，不声称是讲者的逐字规则；问题驱动的叙事也不意味着每页都必须使用问句标题。
 
 ## 用户指定的统计图参考
